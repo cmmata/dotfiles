@@ -13,6 +13,7 @@ personal_homebrew_cli:
   - direnv
   - fluxcd/tap/flux
   - gh
+  - gimlet-io/capacitor/capacitor
   - glab
   - gitleaks
   - helm
@@ -30,6 +31,7 @@ personal_apt_packages:
   - podman
 
 personal_flatpak_packages:
+  - com.bitwarden.desktop
   - io.github.kolunmi.Bazaar
   - io.podman_desktop.PodmanDesktop
   - net.cozic.joplin_desktop

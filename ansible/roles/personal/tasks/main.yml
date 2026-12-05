@@ -4,6 +4,7 @@
     name:
       - fluxcd/tap
       - anomalyco/tap
+      - gimlet-io/capacitor
     state: present
   become: false
 
