@@ -2,7 +2,11 @@
 personal_font_dir: "/usr/local/share/fonts/nerd-fonts"
 
 personal_nerd_fonts:
+  - AtkynsonMono
+  - FiraCode
+  - Hack
   - JetBrainsMono
+  - OpenDyslexic
 
 personal_homebrew_cli:
   - age
