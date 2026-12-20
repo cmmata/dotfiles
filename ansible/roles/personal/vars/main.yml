@@ -17,6 +17,7 @@ personal_homebrew_cli:
   - glab
   - gitleaks
   - helm
+  - mddog
   - kubernetes-cli
   - opencode
   - opentofu
